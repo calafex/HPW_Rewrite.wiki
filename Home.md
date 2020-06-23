@@ -8,7 +8,7 @@ In functions you're able to use _self_<br>
 Be careful, saved data in _self_ on clientside can be lost easily!
 
 I hope this helps<br>
-[Short version](https://github.com/ProfessorBear/Wand/blob/master/spellapi.txt)
+[Short version](https://github.com/Ayditor/HPW_Rewrite/blob/master/spellapi.txt)
 
 ## Functions
 Reference
