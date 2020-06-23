@@ -1,8 +1,8 @@
 # Spells and skins API
-You can find spell examples [here](https://github.com/ProfessorBear/Wand/tree/master/lua/hpwrewrite/spells)<br>
-And skin examples [here](https://github.com/ProfessorBear/Wand/tree/master/lua/hpwrewrite/skins)
+You can find spell examples [here](https://github.com/Ayditor/HPW_Rewrite/tree/master/lua/hpwrewrite/spells)<br>
+And skin examples [here](https://github.com/Ayditor/HPW_Rewrite/tree/master/lua/hpwrewrite/skins)
 
-If you want to make wand based skin, try to use [these animation files ](https://github.com/ProfessorBear/Wand/tree/master/wandfiles)
+If you want to make wand based skin, try to use [these animation files ](https://github.com/ProfessorBear/Wand/tree/master/wandfiles) _(broken link)_
 
 In functions you're able to use _self_<br>
 Be careful, saved data in _self_ on clientside can be lost easily!
